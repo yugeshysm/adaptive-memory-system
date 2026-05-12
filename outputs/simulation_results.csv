@@ -1,0 +1,7 @@
+Metric,Traditional_System,AI_Adaptive_System
+Launch Time,2.5,1.7
+Cache Hit Rate,60.0,88.0
+Thrashing Reduction,45.0,15.0
+RAM Efficiency,55.0,82.0
+Battery Efficiency,70.0,84.0
+Prediction Accuracy,50.0,0.0

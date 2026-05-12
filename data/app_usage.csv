@@ -1,0 +1,5 @@
+timestamp,current_app,next_app,ram_usage,cpu_usage,battery
+08:00,Instagram,WhatsApp,1200,35,88
+08:05,WhatsApp,Chrome,1400,40,86
+08:10,Chrome,YouTube,1600,55,84
+08:15,YouTube,Instagram,1800,60,80
